@@ -1,7 +1,4 @@
 <div align="center">
-  <div style="width:64px;height:64px;background:linear-gradient(135deg,#10a37f,#0d8f6d);border-radius:16px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;">
-    <span style="color:#fff;font-size:28px;font-weight:700;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">M</span>
-  </div>
   <h1 align="center" style="margin:0;font-size:28px;font-weight:700;">GPT Memory</h1>
   <p align="center">Save, manage, and reuse text snippets from your ChatGPT conversations — per-chat and across all chats.</p>
 </div>
@@ -43,10 +40,6 @@
 4. Click **Load unpacked** and select the `GPTMemory/` folder
 5. Open `https://chatgpt.com` — you'll see the **M** floating button on the bottom-right
 
-### Packaged (.zip)
-
-Download `GPTMemory.zip` from the [Releases](../../releases) page and drag it onto `chrome://extensions`.
-
 ## 🧠 Usage Guide
 
 ### Saving a memory
@@ -81,11 +74,11 @@ GPTMemory/
 │   ├── popup.html         # Extension popup (stats & clear)
 │   ├── popup.js
 │   └── popup.css
-├── icons/
-│   ├── icon16.png
-│   ├── icon48.png
-│   └── icon128.png
-└── GPTMemory.zip          # Pre-built packaged extension
+└── icons/
+    ├── icon16.png
+    ├── icon48.png
+    └── icon128.png
+
 ```
 
 ## 🧩 Technical Details
@@ -104,7 +97,7 @@ This project has **no build toolchain** — the source code is directly loadable
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Yerk/gpt-memory.git
+git clone https://github.com/Yyyerk/GPT-Memory.git
 cd gpt-memory
 
 # 2. No install/build needed — load directly into Chrome:
