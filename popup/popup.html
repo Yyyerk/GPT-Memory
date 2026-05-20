@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPT Memory</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="gptm-popup">
+    <div class="gptm-popup-header">
+      <span class="gptm-popup-icon">M</span>
+      <span class="gptm-popup-title">GPT Memory</span>
+    </div>
+    <div class="gptm-popup-stats">
+      <div class="gptm-stat">
+        <span class="gptm-stat-num" id="convCount">0</span>
+        <span class="gptm-stat-label">This Chat</span>
+      </div>
+      <div class="gptm-stat">
+        <span class="gptm-stat-num" id="sharedCount">0</span>
+        <span class="gptm-stat-label">Shared</span>
+      </div>
+      <div class="gptm-stat">
+        <span class="gptm-stat-num" id="totalCount">0</span>
+        <span class="gptm-stat-label">Total</span>
+      </div>
+    </div>
+    <div class="gptm-popup-body">
+      <p class="gptm-popup-hint">
+        Select text on ChatGPT and click <strong>Save</strong> to store memories.
+        Use the <strong>M</strong> button (bottom-right) to open the Memory Bank.
+      </p>
+      <p class="gptm-popup-hint">
+        Right-click selected text &rarr; <strong>Save to GPT Memory</strong>
+      </p>
+    </div>
+    <div class="gptm-popup-footer">
+      <button class="gptm-popup-btn" id="clearAll">Clear All Data</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
